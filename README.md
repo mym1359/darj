@@ -1,16 +1,19 @@
-# darj
-A secure bank receivables collection system based on customer validation
-In banking, the need for centralization, avoiding parallel work, and continuous follow-up of affairs, in addition to increasing productivity and creating order, also leads to the growth and dynamism of that executive unit. Considering the workload of branches and the increasing need to speed up banking operations in order to provide better services to Maskan Bank's esteemed customers and prevent waste of time, as well as the need to transition from a traditional to a modern and electronic platform, the presence of the Bank is being introduced.
-The system enables all users to enter information in a centralized manner without wasting time. This system has the ability to record information on pending cases for the collection of claims, issue notices and installment deduction letters, and provide statistical reports on the collection of claims, as well as the ability to "remind" matters in all areas, as well as enter daily statistics and target statistics for branches to remind colleagues.
-The different sections of this software include:
-• Collection of claims
-Including all matters related to filing and following up and issuing various types of notices and installment deduction letters, as well as preparing various types of reports
-• Reminder
-Displaying and reminding of matters that may be forgotten
-• Branch statistics
-Insert, view and edit daily branch statistics and the possibility of entering exchange contract balances as well as branch target statistics for comparison and extraction
-• Management
-Including viewing reports specific to branch and headquarters management, adding and deleting users, adding and viewing
-Suggestions and criticisms
-📧 Contact
-For inquiries, email me at: mym1359@gmail.com
+# درج | Darj
+
+درج برای سامان‌دهی پیگیری مطالبات بانکی در بستر کاری بانک مسکن طراحی شد. مستندات عمومیِ محمد یدالله مقدم، گردش ثبت پرونده، پیگیری اقدام‌ها و گزارش‌دهی شعب را توضیح می‌دهند.
+
+Darj was designed around receivables follow-up at Bank Maskan. Mohammad Yadollah Moghaddam's public project materials describe case intake, follow-up, and branch reporting.
+
+## گردش کار مستند | Documented workflow
+
+- تشکیل پرونده و پیگیری مطالبات، همراه با تهیهٔ اخطارها و نامه‌های کسر اقساط. / Open and follow up on receivables cases, including notices and installment deduction letters.
+- ثبت یادآوری، آمار روزانه و اهداف شعب. / Record reminders, daily statistics, and branch targets.
+- گزارش‌دهی برای شعب و ستاد و مدیریت کاربران. / Report to branch and central-office users and administer users.
+
+## شواهد عمومی | Public evidence
+
+راهنمای کاربری و مثال موجود در مخزن، شکل گردش کار را نشان می‌دهند. دامنه و تاریخ استقرار، تعداد کاربران یا شعب، و اثر عملیاتی در این مستندات با دادهٔ قابل بررسی گزارش نشده‌اند. برای استناد به این موارد، از سوابق مجاز مؤسسه و تأیید نقش و مسئولیت‌های فردی استفاده شود.
+
+The repository's user guide and example illustrate the workflow. The public materials do not substantiate rollout scope or dates, branch or user counts, or operational impact. Claims about those outcomes or individual responsibilities require institutional records or other authorized evidence.
+
+[نمونهٔ مرتبط / Related prototype](https://github.com/mym1359/darj-smart-collection) · [بازبینی وام مسکن آمریکا / U.S. mortgage repayment review](https://github.com/mym1359/mortgage-repayment-review) · [تماس / Contact](mailto:mym1359@gmail.com)
